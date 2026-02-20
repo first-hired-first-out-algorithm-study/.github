@@ -41,9 +41,9 @@ Step 4: git commit -m "I'm Free!"를 남기고 사라진다.
 
 "오늘도 한 명의 'Out'을 위해 'In'되어 있는 우리들..."
 
-# "현재 생존자: 7명"
+# "현재 생존자: 6명"
 ---
-| <a href="https://github.com/Gimini-3"><img src="https://github.com/Gimini-3.png" width=120/></a> | <a href="https://github.com/seokjun01"><img src="https://github.com/seokjun01.png" width=120/></a> | <a href="https://github.com/kwak513"><img src="https://github.com/kwak513.png" width=120 /></a> | <a href="https://github.com/goodjunseon"><img src="https://github.com/goodjunseon.png" width=120/></a> | <a href="https://github.com/hwangrock"><img src="https://github.com/hwangrock.png" width=120/></a> | <a href="https://github.com/zldzldzz"><img src="https://github.com/zldzldzz.png" width=120/></a> | <a href="https://github.com/koreaioi"><img src="https://github.com/koreaioi.png" width=120/></a> |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| <a href="https://github.com/Gimini-3">김기민</a> | <a href="https://github.com/seokjun01">문석준</a> | <a href="https://github.com/kwak513">곽채연</a> | <a href="https://github.com/goodjunseon">박준선</a> | <a href="https://github.com/hwangrock">황규민</a> | <a href="https://github.com/zldzldzz">이원진</a> | <a href="https://github.com/koreaioi">송우석</a> |
+| <a href="https://github.com/Gimini-3"><img src="https://github.com/Gimini-3.png" width=120/></a> | <a href="https://github.com/seokjun01"><img src="https://github.com/seokjun01.png" width=120/></a> | <a href="https://github.com/kwak513"><img src="https://github.com/kwak513.png" width=120 /></a> | <a href="https://github.com/goodjunseon"><img src="https://github.com/goodjunseon.png" width=120/></a> | <a href="https://github.com/zldzldzz"><img src="https://github.com/zldzldzz.png" width=120/></a> | <a href="https://github.com/koreaioi"><img src="https://github.com/koreaioi.png" width=120/></a> |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| <a href="https://github.com/Gimini-3">김기민</a> | <a href="https://github.com/seokjun01">문석준</a> | <a href="https://github.com/kwak513">곽채연</a> | <a href="https://github.com/goodjunseon">박준선</a> | <a href="https://github.com/zldzldzz">이원진</a> | <a href="https://github.com/koreaioi">송우석</a> |
 
