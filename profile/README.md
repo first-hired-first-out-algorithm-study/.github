@@ -1,5 +1,11 @@
 # 📝 [Team] First Hired First Out (FHFO)
 
+
+## 🏆 명예의 전당
+<img src="./picture/pt1.jpeg" width="260">
+
+---
+
 ## 🚀 Introduction: 탈출은 지능순이 아니라 '취업순'
 저희는 Java와 알고리즘을 공부하지만, 결코 이 스터디에 뼈를 묻을 생각이 없습니다. 우리의 목표는 단 하나, 가장 먼저 취업해서 이 스터디를 합법적으로 탈출(First Out)하는 것입니다.
 
